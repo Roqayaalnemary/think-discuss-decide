@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>فكّر.. ناقش.. قرّر</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas><div class="vig"></div><div class="wipe" id="wipe"></div>
+
+<section class="slide">
+  <div class="big"><span class="rv" style="--d:.2s;display:inline-block">فكّر..</span> <span class="rv y" style="--d:.7s;display:inline-block">ناقش..</span> <span class="rv" style="--d:1.2s;display:inline-block">قرّر</span></div>
+  <div class="en rv" style="--d:1.8s">THINK • DISCUSS • DECIDE</div>
+  <div class="sub rv" style="--d:2.3s">أشياء تحدث في بيئة العمل</div>
+</section>
+
+<section class="slide">
+  <div class="quote" id="q2"></div>
+  <div class="wave rv" style="--d:2.4s"><i></i><i style="animation-delay:.1s"></i><i style="animation-delay:.2s"></i><i style="animation-delay:.3s"></i><i style="animation-delay:.4s"></i><i style="animation-delay:.5s"></i><i style="animation-delay:.6s"></i></div>
+</section>
+
+<section class="slide">
+  <h2 class="hd y rv">تمهيد للنقاش</h2>
+  <div class="txt">
+    <p class="rv" style="--d:.4s">اليوم لن نقدم نصائح تقليدية، بل سنناقش مواقف وأسئلة قد نعيشها جميعاً في بيئة العمل.</p>
+    <p class="rv" style="--d:1.2s">قد نتفق في بعضها ونختلف في بعضها الآخر، لكن الأهم أن نفكر ونستمع لوجهات النظر المختلفة.</p>
+  </div>
+</section>
+
+<section class="slide">
+  <h2 class="hd y rv">قواعد النقاش</h2>
+  <div class="cards">
+    <div class="card rv" style="--d:.3s"><i>👂</i>لكل شخص وجهة نظر تستحق الاستماع</div>
+    <div class="card rv" style="--d:.6s"><i>🤝</i>الاختلاف لا يعني الخلاف</div>
+    <div class="card rv" style="--d:.9s"><i>🎯</i>ناقش الفكرة وليس الشخص</div>
+    <div class="card rv" style="--d:1.2s"><i>🧩</i>لا توجد إجابة واحدة بالضرورة</div>
+  </div>
+</section>
+
+<div id="qs"></div>
+
+<section class="slide" id="last">
+  <div class="quote" id="q11"></div>
+  <div class="big y rv" style="--d:3s;margin-top:5vh;font-size:clamp(30px,5vw,70px)">شكراً لمشاركتكم</div>
+  <div class="en rv" style="--d:3.5s">THINK • DISCUSS • DECIDE</div>
+</section>
+
+<div class="nav">
+  <button class="btn" id="prev">→ السابق</button>
+  <div class="dots" id="dots"></div>
+  <span class="cnt" id="cnt"></span>
+  <button class="btn" id="next">التالي ←</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
